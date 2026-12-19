@@ -13,6 +13,4 @@ htmlcov/
 chroma/
 data/uploads/
 .streamlit/secrets.toml
-.env
-.venv/
-venv/
+.env.example
