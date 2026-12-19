@@ -14,3 +14,4 @@ chroma/
 data/uploads/
 .streamlit/secrets.toml
 .env.example
+chroma_db/
